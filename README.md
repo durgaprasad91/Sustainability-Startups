@@ -16,7 +16,7 @@ Fast iteration using AI tools
 
 🚀 Live Demo
 
-➡️ https://your-vercel-url.vercel.app
+➡️ https://sustainability-startups.vercel.app/
 
 📦 Features
 ✅ Programmatic Static Pages
