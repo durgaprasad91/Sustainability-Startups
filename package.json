@@ -1,0 +1,30 @@
+{
+  "name": "sustainability-startups",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write .",
+    "gen-data": "node scripts/generate-data.js",
+    "gen-sitemap": "node scripts/generate-sitemap.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.555.0",
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8.40.0",
+    "postcss": "^8.4.21",
+    "prettier": "^2.8.8",
+    "tailwindcss": "^3.4.14",
+    "typescript": "5.4.2"
+  }
+}

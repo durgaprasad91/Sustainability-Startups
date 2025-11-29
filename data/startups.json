@@ -1,0 +1,42 @@
+[
+  {
+    "id": "zero-waste-co",
+    "name": "ZeroWaste Co",
+    "slug": "zero-waste-co",
+    "logo": "/logos/zero-waste-co.png",
+    "sector": "Circular Economy",
+    "tags": [
+      "sustainability",
+      "packaging",
+      "biodegradable"
+    ],
+    "funding_usd": 2300000,
+    "stage": "Series A",
+    "hq": "Bengaluru, India",
+    "website": "https://zerowaste.example",
+    "description": "Provides biodegradable packaging solutions to FMCG brands and retailers, reducing single-use plastic waste.",
+    "founded_year": 2018,
+    "impact_score": 87,
+    "employees": 65
+  },
+  {
+    "id": "agri-sense",
+    "name": "AgriSense Labs",
+    "slug": "agri-sense",
+    "logo": "/logos/agri-sense.png",
+    "sector": "AgriTech",
+    "tags": [
+      "precision-agriculture",
+      "iot",
+      "smallholder-farmers"
+    ],
+    "funding_usd": 750000,
+    "stage": "Seed",
+    "hq": "Hyderabad, India",
+    "website": "https://agrisense.example",
+    "description": "IoT sensors + ML to help small farmers optimize irrigation and reduce water use.",
+    "founded_year": 2020,
+    "impact_score": 92,
+    "employees": 18
+  }
+]
