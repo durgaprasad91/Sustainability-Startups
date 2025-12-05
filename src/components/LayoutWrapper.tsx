@@ -9,14 +9,13 @@ export default function LayoutWrapper({ children }: { children: React.ReactNode 
 
   // Hide layout on internal pages
   const hideLayout =
-    pathname.startsWith("/startups") || pathname.startsWith("/top-funded");
+    pathname.startsWith("/startups") || pathname.startsWith("/top-funded") || pathname.startsWith("/tags");
 
   return (
     <div className="min-h-screen flex flex-col relative">
 
-      {/* ============================= */}
       {/* NAVBAR (Hidden on some pages) */}
-      {/* ============================= */}
+
       {!hideLayout && (
         <header className="w-full flex flex-col items-center mt-4 gap-3 px-4">
 
@@ -58,16 +57,14 @@ export default function LayoutWrapper({ children }: { children: React.ReactNode 
         </header>
       )}
 
-      {/* ============================= */}
       {/* MAIN CONTENT */}
-      {/* ============================= */}
-      <main className="container mx-auto px-4 py-8 flex-1">
+
+      <main className={`container mx-auto px-4 ${ hideLayout ? "pt-2 pb-8" : "py-8" } flex-1`}>
         {children}
       </main>
 
-      {/* ============================= */}
       {/* FOOTER */}
-      {/* ============================= */}
+      
       {!hideLayout && (
         <footer
           className="

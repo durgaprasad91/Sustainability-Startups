@@ -13,7 +13,7 @@ export default memo(function StartupCard({ s }: { s: Startup }) {
         <div className="flex-1">
           <div className="flex items-center justify-between">
             <h3 className="font-semibold text-lg">
-              <Link href={`/startups/${s.slug}`} className="hover:underline">{s.name}</Link>
+              <Link href={`/startups/${s.slug}?from=startups`} className="hover:underline">{s.name}</Link>
             </h3>
             <StageBadge>{formatStage(s.stage)}</StageBadge>
           </div>

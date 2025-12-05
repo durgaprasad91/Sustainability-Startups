@@ -13,3 +13,9 @@ export type Startup = {
   impact_score?: number;
   website?: string;
 };
+
+// [slug]/page.tsx
+export type DetailPageProps = {
+  params: { slug: string };
+  searchParams: { from?: string; tag?: string };
+};

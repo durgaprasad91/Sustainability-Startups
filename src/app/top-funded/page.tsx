@@ -36,7 +36,7 @@ export default function TopFundedPage() {
         {top.map((s, i) => (
           <Link
             key={s.slug}
-            href={`/startups/${s.slug}`}
+            href={`/startups/${s.slug}?from=top-funded`}
             className="
               rounded-xl p-4 bg-white/70 dark:bg-white/10 
               border border-slate-200/50 dark:border-white/10 

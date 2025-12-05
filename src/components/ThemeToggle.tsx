@@ -30,7 +30,7 @@ export default function ThemeToggle() {
 
   return (
     <button onClick={toggle} aria-label="Toggle theme" className="p-2 rounded-full bg-transparent">
-      {isDark ? "🌙" : "☀️"}
+      {isDark ? "☀️" : "🌙"}
     </button>
   );
 }
